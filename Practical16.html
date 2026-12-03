@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo-Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef3ff;
+            text-align: center;
+            padding: 30px;
+        }
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+        p::first-letter {
+            color: blue;
+            font-size: 25px;
+        }
+        a:hover {
+            color: red;
+        }
+        button {
+            padding: 10px 20px;
+            background: navy;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: green;
+        }
+        li:first-child {
+            color: crimson;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to CSS</h1>
+    <p>Pseudo-elements add decorative content to webpages.</p>
+    <h2>Our Features</h2>
+    <ul>
+        <li>Easy Navigation</li>
+        <li>Attractive Design</li>
+        <li>Responsive Layout</li>
+    </ul>
+    <a href="https://www.w3schools.com/css/">Learn CSS</a>
+    <br><br>
+    <button type="button">Explore More</button>
+</body>
+</html>
