@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff7ed;
+            text-align: center;
+            margin: 0;
+        }
+        h1 {
+            color: #b54708;
+        }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            padding: 20px;
+        }
+        .item {
+            background: white;
+            width: 220px;
+            flex: 1 1 200px;
+            max-width: 260px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px #ddd;
+        }
+        .item h2 {
+            color: #b54708;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+        button {
+            background: #b54708;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Food Menu</h1>
+    <div class="menu">
+        <div class="item">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza.</p>
+            <p class="price">₹199</p>
+            <button type="button">Order Now</button>
+        </div>
+        <div class="item">
+            <h2>Burger</h2>
+            <p>Fresh vegetable burger.</p>
+            <p class="price">₹99</p>
+            <button type="button">Order Now</button>
+        </div>
+        <div class="item">
+            <h2>Pasta</h2>
+            <p>Creamy and tasty pasta.</p>
+            <p class="price">₹149</p>
+            <button type="button">Order Now</button>
+        </div>
+        <div class="item">
+            <h2>Sandwich</h2>
+            <p>Fresh grilled sandwich.</p>
+            <p class="price">₹79</p>
+            <button type="button">Order Now</button>
+        </div>
+    </div>
+</body>
+</html>
