@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Accessible Student Portal</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 20px;
+background: #f4f7fb;
+}
+header, nav, footer {
+background: #173b67;
+color: white;
+padding: 15px;
+text-align: center;
+}
+nav a, footer a {
+color: white;
+margin: 10px;
+}
+section {
+background: white;
+padding: 15px;
+margin: 15px 0;
+}
+input, textarea, select, button {
+display: block;
+margin: 8px 0 15px;
+padding: 8px;
+max-width: 100%;
+}
+a:focus, input:focus, button:focus,
+textarea:focus, select:focus {
+outline: 3px solid orange;
+}
+.skip-link {
+position: absolute;
+left: -9999px;
+}
+.skip-link:focus {
+position: static;
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<h1>Chitkara College Student Portal</h1>
+</header>
+
+<nav aria-label="Main navigation">
+<a href="#courses">Courses</a>
+<a href="#announcements">Announcements</a>
+<a href="#feedback">Feedback</a>
+</nav>
+<main id="main" tabindex="-1">
+<section>
+<h2>Welcome, Student!</h2>
+<img src="C:\Users\dell\OneDrive\Desktop\PRIYANSHI\HTML\welcome banner.jpg" width="40%"height="150px"
+alt="Welcome banner for college students">
+<p>Access courses and college announcements here.</p>
+</section>
+<section id="courses">
+<h2>My Courses</h2>
+<ul>
+<li>Web Technologies</li>
+<li>Programming in C</li>
+<li>Mathematics</li>
+</ul>
+</section>
+<section id="announcements">
+<h2>Announcements</h2>
+<p>Check the official college notice board for updates.</p>
+</section>
+<section id="feedback">
+<h2>Feedback Form</h2>
+<form id="feedbackForm">
+<label for="name">Full Name:</label>
+<input type="text" id="name" required
+aria-describedby="nameHelp">
+<small id="nameHelp">Enter your full name.</small>
+<label for="email">Email:</label>
+<input type="email" id="email" required>
+<label for="rating">Rating:</label>
+<select id="rating" required>
+<option value="">Choose a rating</option>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+</select>
+<label for="comments">Comments:</label>
+<textarea id="comments" required></textarea>
+<button type="submit">Submit Feedback</button>
+</form>
+<p id="message" role="status" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+<p>Chitkara College</p>
+</footer>
+<script>
+document.getElementById("feedbackForm").addEventListener(
+"submit", function(event) {
+event.preventDefault();
+document.getElementById("message").textContent =
+"Thank you for your feedback!";
+}
+);
+</script>
+
+</body>
+</html>
