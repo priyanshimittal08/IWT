@@ -1,22 +1,113 @@
+Experiment No. 4.
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Program:
 <!DOCTYPE html>
 <html>
-    <body>
-        <h2>types of beverages</h2>
+<head>
+    <title>Course Information</title>
+</head>
+<body>
+    <header id="home">
+        <h1>Course Information Portal</h1>
+        <p>Department of Computer Science and Engineering</p>
+    </header>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#subjects">Subjects</a> |
+        <a href="#timetable">Timetable</a> |
+        <a href="#resources">Resources</a>
+    </nav>
+    <hr>
+    <section id="about">
+        <h2>About the Course</h2>
+        <p>
+            The B.Tech Computer Science and Engineering course
+            provides knowledge of programming, web development,
+            databases, and computer systems.
+        </p>
+    </section>
+    <section id="subjects">
+        <h2>Subjects Covered</h2>
+        <h3>Ordered List: Learning Plan</h3>
         <ol>
-            <li>Tea
-                <ol>
-                    <li>green tea</li>
-                    <li>Black tea</li>
-                </ol>
-            </li>
-            <li>Coffee
-                <ol>
-                    <li>Filter</li>
-                    <li>Americano</li>
-                </ol>
-            </li>
-            <li>Cold Drink</li>
-            <li>Milkshakes</li>
+            <li>Learn HTML basics</li>
+            <li>Study CSS styling</li>
+            <li>Learn JavaScript</li>
+            <li>Build a web project</li>
         </ol>
-    </body>
+        <h3>Unordered List: Core Subjects</h3>
+        <ul>
+            <li>Programming in C</li>
+            <li>Introduction to Web Technologies</li>
+            <li>Mathematics</li>
+            <li>Computer Fundamentals</li>
+        </ul>
+        <h3>Nested List: Web Technologies</h3>
+        <ul>
+            <li>HTML
+                <ul>
+                    <li>Document Structure</li>
+                    <li>Lists and Tables</li>
+                    <li>Hyperlinks</li>
+                </ul>
+            </li>
+            <li>CSS
+                <ul>
+                    <li>Colors and Fonts</li>
+                    <li>Layouts</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+    <section id="timetable">
+        <h2>Sample Course Timetable</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Programming in C</td>
+                <td>9:00 AM</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Web Technologies</td>
+                <td>10:00 AM</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Mathematics</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Computer Fundamentals</td>
+                <td>12:00 PM</td>
+            </tr>
+        </table>
+    </section>
+    <section id="resources">
+        <h2>Useful Learning Resources</h2>
+        <ul>
+            <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                    HTML Documentation
+                </a>
+            </li>
+            <li>
+                <a href="https://www.w3schools.com/html/">
+                    HTML Tutorials
+                </a>
+            </li>
+        </ul>
+    </section>
+    <p><a href="#home">Back to Top</a></p>
+    <footer>
+        <hr>
+        <p> 2026 Course Information Portal</p>
+    </footer>
+</body>
 </html>
