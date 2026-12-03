@@ -1,0 +1,51 @@
+1.HTML FILE
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Demo</title>
+    <!-- Internal CSS -->
+    <style>	
+        body {
+            background-color: whitesmoke;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+        .content {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        #footer {
+            color: green;
+            font-style: italic;
+        }
+    </style>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to CSS</h1>
+    <p class="content">
+        CSS makes webpages attractive using colors, fonts,
+        spacing, and text styling.
+    </p>
+    <h2 style="color: crimson; font-size: 24px;">
+        Inline CSS Example
+    </h2>
+    <p id="footer">Learning CSS is easy and interesting!</p>
+</body>
+</html>
+
+2.CSS FILE
+p {
+    padding: 10px;
+}
+h2 {
+    text-decoration: underline;
+}
+body {
+    border: 2px solid steelblue;
+}
