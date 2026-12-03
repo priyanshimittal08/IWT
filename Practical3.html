@@ -1,11 +1,57 @@
+Experiment No. 3.
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+Program:
 <!DOCTYPE html>
 <html>
-    <title> My College </title>
-    <body>
-        <h1> Welcome to My College</h1>
-        <img src="https://dfhe5ze0n4pxu.cloudfront.net/College/Image/Image-1737800823238.JPG" alt="campus.jpg" width="600" height="300">
-        <h2> About My College</h2>
-        <p> Chitkara University, ranked No. 1* in India, is recognised as one of the Best** colleges in the country across Engineering, Management and key disciplines. Situated just 30 km from Chandigarh and consistently securing top positions in national and global rankings, we offer industry-led programs, expert faculty, modern facilities, and access to 2,000+ recruiters, preparing you for successful careers in India and abroad.</p>
-        <a href="https://www.chitkara.edu.in/"> click here to visit official website</a>
-    </body>
+<head>
+    <title>CSE Department</title>
+</head>
+<body>
+    <header>
+        <h1>Department of Computer Science and Engineering</h1>
+        <p>Chitkara University, Punjab</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About Us</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <main id="home">
+        <section id="about">
+            <h2>About Our Department</h2>
+            <article>
+                <h3>Welcome to CSE</h3>
+                <p>
+                    The Computer Science and Engineering department
+                    focuses on programming, software development,
+                    computer systems, and emerging technologies.
+                </p>
+            </article>
+        </section>
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <article>
+                <h3>Bachelor of Technology in CSE</h3>
+                <p>
+                    Students learn programming, data structures,
+                    web technologies, databases, and networking.
+                </p>
+            </article>
+        </section>
+        <aside>
+            <h3>Department Highlights</h3>
+            <ul>
+                <li>Programming and coding activities</li>
+                <li>Technical workshops</li>
+                <li>Project-based learning</li>
+            </ul>
+        </aside>
+    </main>
+    <footer id="contact">
+        <p>Department of Computer Science and Engineering</p>
+        <p>Chitkara University, Punjab, India</p>
+        <p>2026 CSE Department</p>
+    </footer>
+</body>
 </html>
