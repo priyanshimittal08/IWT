@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Cards</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        .card {
+            width: 250px;
+            height: 280px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid #24558a;
+            border-radius: 10px;
+            background: white;
+        }
+        .card h2 {
+            color: #173b67;
+        }
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        button {
+            background: #24558a;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Products & Services</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>Create attractive and responsive websites.</p>
+            <p class="price">₹2,000</p>
+            <button type="button">Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Web Development</h2>
+            <p>Build functional websites using modern tools.</p>
+            <p class="price">₹3,000</p>
+            <button type="button">Learn More</button>
+        </div>
+        <div class="card">
+            <h2>Graphic Design</h2>
+            <p>Design creative graphics and digital content.</p>
+            <p class="price">₹1,500</p>
+            <button type="button">Learn More</button>
+        </div>
+    </div>
+</body>
+</html>
