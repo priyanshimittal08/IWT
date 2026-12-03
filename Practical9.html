@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal | ABC College</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #263238;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #173b67;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #24558a;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover,
+        nav a:focus {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px #d6dce5;
+        }
+
+        h2 {
+            color: #173b67;
+        }
+        button {
+            background-color: #24558a;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #173b67;
+        }
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 6px 0 14px;
+            border: 1px solid #b8c4d1;
+            border-radius: 5px;
+            font: inherit;
+        }
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid #24558a;
+            outline-offset: 1px;
+        }
+        .message {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #173b67;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+            main {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Your learning, activities, and support in one place</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">Courses</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main>
+        <section id="dashboard">
+            <h2>Welcome, Student!</h2>
+         <p>Access important academic information and student services.</p>
+            <button type="button" onclick="showMessage()">
+                View Portal Status
+            </button>
+            <p id="statusMessage" class="message" role="status"></p>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Mathematics</li>
+            </ul>
+            <button type="button" onclick="showCourses()">
+                View Course Message
+            </button>
+            <p id="courseMessage" class="message" role="status"></p>
+        </section>
+        <section id="announcements">
+            <h2>Announcements</h2>
+            <article>
+                <h3>Upcoming Assessments</h3>
+        <p>Check your official academic schedule for examination dates.</p>
+            </article>
+            <article>
+                <h3>College Updates</h3>
+          <p>Visit the college notice board for the latest information.</p>
+            </article>
+        </section>
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <form id="feedbackForm">
+                <label for="studentName">Student Name:</label>
+                <input type="text" id="studentName" name="studentName"
+                      placeholder="Enter your name" required minlength="2">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <label for="rating">Rate the Portal:</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Select a rating</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+               <option value="Needs Improvement">Needs Improvement</option>
+                </select>
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" rows="4"
+                          placeholder="Write your feedback" required
+                          minlength="5" maxlength="300"></textarea>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </form>
+            <p id="feedbackMessage" class="message" role="status"
+               aria-live="polite"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 ABC College. All rights reserved.</p>
+    </footer>
+    <script>
+        function showMessage() {
+            document.getElementById("statusMessage").textContent =
+                "The student portal interface is working correctly.";
+        }
+        function showCourses() {
+            document.getElementById("courseMessage").textContent =
+                "Your course list is displayed above.";
+        }
+        document.getElementById("feedbackForm").addEventListener(
+            "submit", function(event) {
+                event.preventDefault();
+                document.getElementById("feedbackMessage").textContent =
+           "Thank you! Your feedback has been recorded for this demo.";
+            }
+        );
+        document.getElementById("feedbackForm").addEventListener(
+            "reset", function() {
+               document.getElementById("feedbackMessage").textContent = "";
+            }
+        )
+    </script>
+</body>
+</html>
