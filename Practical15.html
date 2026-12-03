@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+        }
+        header, footer {
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+        nav {
+            background: #333;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 1rem;
+        }
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            width: 90%;
+            margin: 2rem auto;
+        }
+        article {
+            background: white;
+            padding: 1rem;
+            flex: 1 1 250px;
+        }
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 0.5rem;
+            }
+            main {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Daily News Portal</h1>
+</header>
+<nav>
+    <a href="#national">National</a>
+    <a href="#sports">Sports</a>
+    <a href="#tech">Technology</a>
+</nav>
+<main>
+    <article id="national">
+        <h2>National News</h2>
+        <p>Latest national updates and news.</p>
+    </article>
+    <article id="sports">
+        <h2>Sports News</h2>
+        <p>Sports events and match highlights.</p>
+    </article>
+    <article id="tech">
+        <h2>Technology News</h2>
+        <p>Latest science and technology updates.</p>
+    </article>
+</main>
+<footer>
+    <p>2026 Daily News Portal</p>
+</footer>
+</body>
+</html>
