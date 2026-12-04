@@ -1,17 +1,17 @@
-LIFELINK — HTML & CSS WEBSITE PROJECT
+## 📌 About the Project
 
-How to view:
-1. Extract the LifeLink folder.
-2. Open index.html in a browser.
-3. Navigate using the top menu.
+LifeLink is a front-end web development project created using HTML5, CSS3, and Bootstrap. It provides a user-friendly interface where visitors can explore blood donation information, learn about donor eligibility, discover donation camps, and access donor registration and blood request pages.
 
-Technology:
-- HTML5
-- CSS3
-- Google Fonts loaded from Google Fonts (internet required for those fonts; fallback fonts are included).
+The main objective is to promote the importance of blood donation and encourage individuals to contribute towards saving lives.
 
-Notes:
-- This is a static front-end design demonstration.
-- Forms are visual examples only; they do not submit or store data.
-- Replace the sample team names and illustrative content as needed.
-- Blood compatibility content is simplified educational information. Clinical decisions require professional testing and advice.
+## ✨ Features
+
+- **Home Page:** Introduction to LifeLink and the importance of blood donation.
+- **Blood Groups:** Information about different blood groups and their compatibility.
+- **Become a Donor:** A registration form for individuals interested in donating blood.
+- **Request Blood:** A form-based interface for requesting blood.
+- **Donation Camps:** Information about blood donation camps and related activities.
+- **About Us:** Details about the mission and vision of LifeLink.
+- **Contact Us:** Contact information and a form for user queries.
+- **Responsive Design:** User-friendly layout for different screen sizes.
+- **Easy Navigation:** Consistent navigation menu for accessing different pages.
